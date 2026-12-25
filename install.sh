@@ -140,7 +140,7 @@ for url in "${PKGS[@]}"; do
   if [ -f "$file" ]; then
     print_warn "Skipping existing $(basename "$file")"
   else
-    echo "Downloading $(basename "$file")..."
+    echo "Downloading $(basename "$file")... url: $url"
     curl -L --fail -o "$file" "$url"
     print_ok "Downloaded $(basename "$file")"
   fi
